@@ -34,6 +34,7 @@ class TestMappingUtilityFunctions(cmptest.TestCase):
         test = {
             "Assets:Test": "Assets:My Test",
             "Assets:Test-Bank": "Assets:Test Bank",
+            "Assets:Test\n    ; card: 1234": "Assets:My Test\n    ; card: 1234",
             "Assets:Testx": "Assets:Testx",
             "Assets:ABC": "Assets:ABC",
             "Assets:Test  Assets:Test": "Assets:My Test  Assets:My Test",
