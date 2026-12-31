@@ -234,7 +234,7 @@ def map_data(string, config):
         return string
 
     for account in account_map:
-        string = re.sub(rf"\b{account}(?=  |\t|$)", account_map[account], string)
+        string = re.sub(rf"\b{account}(?=  |\t|\n|$)", account_map[account], string)
 
     def map_currency(match):
         currency = match.group(2)
